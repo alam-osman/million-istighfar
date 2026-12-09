@@ -1,8 +1,0 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.alam_osman.twa",
-        "sha256_cert_fingerprints": ["0E:DB:25:50:E3:02:0E:11:6B:1F:79:72:B7:2A:15:29:6C:ED:F5:06:05:DB:4A:69:CD:54:FF:CD:10:6C:E5:EE"]
-      }
-    }]
